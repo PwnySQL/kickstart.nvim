@@ -849,10 +849,10 @@ do
     -- https://github.com/neovim/nvim-lspconfig/blob/master/lsp/clangd.lua suggests to create a symlink
     -- to the compile_commands.json to the root of the project, i.e.
     -- cd path/to/current
-    -- ln -s $(pwd)/build/x64-linux-clang21_1-debug/compile_commands.json $(pwd)
+    -- ln -s $(pwd)/build/x64-linux-clang23_1-debug/compile_commands.json $(pwd)
     clangd = {
       cmd = {
-        '/opt/home/buildbot/halcon/toolchains/x64-linux/clang-21.1.4/bin/clangd', -- Use the exact version such that clang-format uses the expected formatting rules.
+        '/opt/home/buildbot/halcon/toolchains/x64-linux/clang-23.1.2/bin/clangd', -- Use the exact version such that clang-format uses the expected formatting rules.
         '--header-insertion=never', -- Does not work properly with HALCON's accumulated headers
         '-j=16', -- Use 16 threads
         '--pch-storage=memory', -- store precompiled headers in memory rather than on disk
