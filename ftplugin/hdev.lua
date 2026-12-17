@@ -17,4 +17,4 @@ vim.treesitter.language.register('xml', { 'hdev' })
 local hdev_indent = "\x12=matchstr(getline(line('.')-1), '^[^>]*>\\zs[[:blank:]]*')\x0D"
 vim.fn.setreg('l', 'o\x15<l>' .. hdev_indent .. '</l>\x1bF<i', 'c')
 vim.fn.setreg('c', 'o\x15<c>' .. hdev_indent .. '* </c>\x1bF<i', 'c')
-vim.fn.setreg('r', 'k/^<c>.\\{70,\\}$\x0D0f>ly:call search("\\*", "cW")\x0D68|F cl</c>\x0D\x15<c>\x120* \x1b', 'c')
+vim.fn.setreg('r', 'k/^<c>.\\{70,\\}$\x0D0f>ly:call search("\\*", "cW")\x0D68|F cl</c>\x1blDo\x15<c>\x120* \x12"\x1b', 'c')
